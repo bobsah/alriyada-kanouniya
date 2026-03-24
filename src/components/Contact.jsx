@@ -1,4 +1,5 @@
 import React from 'react';
+import { Button } from './ui/button';
 
 const Contact = () => {
   return (
@@ -75,9 +76,9 @@ const Contact = () => {
                 <textarea rows={4} placeholder="Votre message ici..." className="w-full text-[16px] font-normal font-inter text-black outline-none bg-transparent resize-none" />
               </div>
 
-              <button className="w-full h-[64px] bg-[#1d5288] text-white rounded-xl font-semibold font-epilogue text-lg shadow-lg hover:bg-[#3366cc] transition-all">
+              <Button className="w-full h-[64px] bg-[#1d5288] text-white rounded-xl font-semibold font-epilogue text-lg shadow-lg hover:bg-[#3366cc] transition-all">
                 Envoyer
-              </button>
+              </Button>
             </form>
           </div>
         </div>

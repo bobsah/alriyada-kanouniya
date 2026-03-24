@@ -1,4 +1,5 @@
 import React from 'react';
+import { Button } from './ui/button';
 
 const Hero = () => {
   return (
@@ -27,12 +28,12 @@ const Hero = () => {
 
           {/* Action Button */}
           <div className="flex items-center gap-12">
-            <button className="w-[258px] h-[64px] bg-[#1d5288] text-white rounded-xl font-semibold font-epilogue text-lg shadow-[0_7px_16.9px_rgba(255,255,255,0.51)] hover:bg-[#3366cc] transition-all flex items-center justify-center gap-2 border-2 border-transparent">
+            <Button className="w-[258px] h-[64px] bg-[#1d5288] text-white rounded-xl font-semibold font-epilogue text-lg shadow-[0_7px_16.9px_rgba(255,255,255,0.51)] hover:bg-[#3366cc] transition-all flex items-center justify-center gap-2 border-2 border-transparent">
               <span>Commencer maintenant</span>
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
               </svg>
-            </button>
+            </Button>
           </div>
         </div>
       </div>
